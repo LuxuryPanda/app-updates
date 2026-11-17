@@ -1,7 +1,7 @@
 {
-  "version": "2.8.0",
-  "releasedAt": "2026-11-03",
-  "notes": "### Added\n- Whole device browsing in Files Explorer, within permission limits.\n- Design System to standardise elements across all features.\n\n### Changed\n- Redesigned Settings page",
+  "version": "2.9.0",
+  "releasedAt": "2026-11-17",
+  "notes": "### Added\n- Custom environments in the Builds launcher.\n- MCP tools for screenshots, recordings, device logs, crash reports, diagnostics, preferences, build details and purchases on Android and iOS.\n- MCP actions to uninstall the game, clear its data, open deeplinks and TestFlight, and cancel builds.\n- MCP server status and Claude Code setup command in Settings.\n\n### Changed\n- MCP server accepts only local requests.\n- Android recordings stop and save at the time limit.\n\n### Fixed\n- iOS screen recording when the recorder doesn\u0027t detect the iPhone.\n- Video thumbnails on Apple Silicon Macs without Rosetta.",
   "d": {},
   "u": {
     "p": "x",
