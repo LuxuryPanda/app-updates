@@ -1,7 +1,7 @@
 {
-  "version": "2.9.0",
-  "releasedAt": "2026-11-17",
-  "notes": "### Added\n- Custom environments in the Builds launcher.\n- MCP tools for screenshots, recordings, device logs, crash reports, diagnostics, preferences, build details and purchases on Android and iOS.\n- MCP actions to uninstall the game, clear its data, open deeplinks and TestFlight, and cancel builds.\n- MCP server status and Claude Code setup command in Settings.\n\n### Changed\n- MCP server accepts only local requests.\n- Android recordings stop and save at the time limit.\n\n### Fixed\n- iOS screen recording when the recorder doesn\u0027t detect the iPhone.\n- Video thumbnails on Apple Silicon Macs without Rosetta.",
+  "version": "2.10.0",
+  "releasedAt": "2026-12-18",
+  "notes": "### Added\n- Multi-game support with a game switcher and a Games section in Settings.\n- \u0060list_games\u0060 MCP tool and a \u0060game\u0060 parameter on MCP tools.\n- Notion token from 1Password.\n- Restore Device Logs from the last session.\n\n### Changed\n- Redesigned Device Logs page.\n- Device Logs export contains only entries that pass the active filters.\n- Downloaded builds are stored in one folder per game.\n- Build presets and recent branches are stored per game.\n- Saved build presets are grouped apart from configurations in the launcher.\n- RevenueCat settings moved from Settings to the game editor.\n- adb updated to 37.0.3.\n- \u0022Favorites Only\u0022 shows a clear empty state and is disabled with no favourite developers.\n\n### Fixed\n- Sign-in panel no longer shows at launch when already signed in.\n- Builds page reports an expired TeamCity token instead of an unreachable server.\n- Default branch missing from the build branch list.\n- Notion tickets missing Product Owner or Epic, and duplicate tickets after a retry.\n- Builds installed on the wrong device, and install failures with no message.\n- TeamCity and renamed release downloads replacing other files.\n- Device Logs memory growth in long captures.\n- App ignoring quit requests from the system while the MCP server runs.",
   "d": {},
   "u": {
     "p": "x",
